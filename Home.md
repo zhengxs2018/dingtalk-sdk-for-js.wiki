@@ -21,7 +21,7 @@ $ pnpm add @zhengxs/wechaty-puppet-dingtalk
 
 </div>
 
-### 👋 使用
+## 👋 使用
 
 创建一个 [钉钉应用](https://open-dev.dingtalk.com/fe/app#/corp/app)，并运行以下代码：
 
